@@ -22,7 +22,7 @@ Este sistema utiliza criptografia de senhas com *bcrypt*, garantindo que:
 ### Método 1: Executar código fonte
 ```bash
 # Clone o repositório
-git clone https://github.com/godkaue4/sistema-login.git
+git clone https://github.com/godkaue4/system-login.git
 
 # Entre na pasta
 cd sistema-login
